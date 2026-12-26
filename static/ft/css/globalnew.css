@@ -1135,4 +1135,811 @@ div.overlayLoginClose a:visited {
     right: 10px;
     top: 10px;
     position: absolute;
-    background:
+    background: transparent url(/static/ft/img/v2/btn_close_signup.gif) left top no-repeat;
+}
+
+div.overlaySignupClose a:hover,
+div.overlaySignupClose a:active {
+    background: transparent url(/static/ft/img/v2/btn_close_signup.gif) left -11px no-repeat;
+}
+
+div#registerBanner {
+    position: relative;
+    width: 224px;
+    height: 135px;
+}
+
+div#registerBanner div#para {
+    position: absolute;
+    top: 42px;
+    left: 15px;
+    width: 200px;
+    color: #151515;
+    font-size: 0.9em;
+}
+
+div#registerBanner div#signupButton {
+    position: absolute;
+    width: 134px;
+    height: 46px;
+    bottom: 10px;
+    right: 10px;
+    cursor: pointer;
+}
+
+div.signupButtonNormal {
+    background: url("/static/ft/img/v2/btn_signup.gif") left top no-repeat;
+}
+
+div.signupButtonHover {
+    background: url("/static/ft/img/v2/btn_signup.gif") left -46px no-repeat;
+}
+
+div#slideshowBanner {
+    position: relative;
+    width: 224px;
+    height: 135px;
+    cursor: pointer;
+    background: url("/static/ft/img/v2/homepage_slideshow.gif") left top no-repeat;
+}
+
+div#slideshowBanner:hover {
+    background: url("/static/ft/img/v2/homepage_slideshow.gif") left -135px no-repeat;
+}
+
+div#gradbunnyBanner {
+    position: relative;
+    width: 224px;
+    height: 135px;
+    cursor: pointer;
+    background: url("/static/ft/img/v2/homepage_graduation_banner.jpg") left top no-repeat;
+}
+
+div.signupLink a:link,
+div.signupLink a:visited {
+    background: transparent;
+    color: #1b619b;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0;
+    display: inline;
+    float: none;
+    position: relative;
+}
+
+div.signupLink a:hover,
+div.signupLink a:active {
+    background: transparent;
+    color: #7bb1de;
+}
+
+div#overlayObjectGlobal {
+    position: absolute;
+    background: none;
+    z-index: 50;
+    margin: auto;
+    color: black;
+}
+
+.overlayHTMLul {
+    display: block;
+    padding: 0 12px;
+    height: 45px;
+}
+
+.overlayHTMLul li {
+    list-style-type: none;
+    float: left;
+}
+
+div#domooverlay {
+    display: none;
+    z-index: 50;
+    position: absolute;
+    width: 461px;
+    height: 333px;
+    top: 100px;
+    left: 234px;
+}
+
+div#domooverlay div#trybtn {
+    position: absolute;
+    width: 461px;
+    height: 30px;
+    top: 164px;
+    left: 0;
+    text-align: center;
+}
+
+div#domooverlay div#closebtn {
+    font-size: 10px;
+    background: url("https://web.archive.org/web/20110408223028im_/http://goanimate.com/static/domo/img/promotion/btn_close.png");
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    top: 80px;
+    left: 378px;
+    cursor: pointer;
+}
+
+div#domooverlay div#textpara {
+    position: absolute;
+    font-size: 1.2em;
+    color: #52720a;
+    top: 100px;
+    left: 60px;
+    width: 330px;
+    text-align: center;
+}
+
+div.overlay_header {
+    float: left;
+    width: 500px;
+    height: 37px;
+}
+
+div.overlay_header_title {
+    position: absolute;
+    left: 10px;
+    color: white;
+    font-size: 22px;
+    height: 25px;
+    top: 6px;
+    width: 400px;
+    z-index: 200;
+}
+
+div.overlay_footer {
+    float: left;
+    width: 500px;
+    height: 30px;
+}
+
+div.overlayClose a:link,
+div.overlayClose a:visited {
+    display: block;
+    float: right;
+    width: 16px;
+    height: 16px;
+    right: 60px;
+    top: 12px;
+    position: absolute;
+    background: transparent url(/static/ft/img/dl_animation/btn_close_gray.png) left top no-repeat;
+}
+
+div.overlayClose a:hover,
+div.overlayClose a:active {
+    background: transparent url(/static/ft/img/dl_animation/btn_close_gray.png) left -16px no-repeat;
+}
+
+div.overlay_tag_title {
+    float: left;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 15px;
+    padding: 9px 15px;
+    text-align: center;
+    width: 450px;
+    color: #333;
+    background: transparent url(/static/ft/img/v2/img_ziczac_bg.gif) left top repeat-y;
+}
+
+div.plusLabel60 {
+    position: absolute;
+    width: 27px;
+    height: 28px;
+    top: 34px;
+    left: 35px;
+}
+
+div.plusLabel90 {
+    position: absolute;
+    width: 27px;
+    height: 28px;
+    top: 64px;
+    left: 65px;
+}
+
+.centeredentity {
+    float: left;
+    width: 100%;
+    position: relative;
+}
+
+.centeredentity_ul {
+    clear: left;
+    float: left;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    position: relative;
+    left: 50%;
+    text-align: center;
+}
+
+.centeredentity_ul_li {
+    display: block;
+    float: left;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    position: relative;
+    right: 50%;
+}
+
+a.sitebtn {
+    color: #fff;
+}
+
+div.bottomlangbar {
+    background-color: #606060;
+    text-align: center;
+    padding: 0.6em 0;
+}
+
+div.bottomlangbar .element {
+    margin-right: 20px;
+}
+
+div.bottomlangbar .element .selected {
+    color: #000;
+}
+
+div.bottomlangbar .element a {
+    color: #dfdfdf;
+}
+
+div.bottomlangbar .element a:hover {
+    color: #000;
+}
+
+div.growlUI h1,
+div.growlUI h2 {
+    color: white;
+    padding: 5px 5px 5px 75px;
+    text-align: left;
+    margin: 0;
+    font-family: "trebuchet ms", verdana, arial;
+}
+
+div#growlnotify,
+div#growlerror {
+    width: 52px;
+    height: 52px;
+    display: none;
+    float: left;
+}
+
+div.growlcontent {
+    width: 290px;
+    color: #fff;
+    font-size: 15px;
+    float: right;
+}
+
+div.growltitle {
+    width: 290px;
+    font-weight: bold;
+    float: left;
+}
+
+div#growlfeedback {
+    padding-top: 10px;
+    width: 290px;
+    float: left;
+}
+
+.badge_30 {
+    background: transparent url(/static/ft/img/badge/badges_30.png?v=3) no-repeat 0 0;
+    display: block;
+    height: 30px;
+    width: 30px;
+}
+
+.badge_50 {
+    background: transparent url(/static/ft/img/badge/badges_50.png?v=3) no-repeat 0 0;
+    display: block;
+    position: relative;
+    height: 50px;
+    width: 50px;
+}
+
+.badge_50 .owned {
+    background-color: #000;
+    color: #fff;
+    font-weight: 11px;
+    padding: 0 2px;
+    position: absolute;
+    bottom: -3px;
+    right: -3px;
+    -webkit-border-radius: 3px;
+    -moz-border-radius: 3px;
+    border-radius: 3px;
+}
+
+.badge_100 {
+    background: transparent url(/static/ft/img/badge/badges_100.png?v=3) no-repeat 0 0;
+    display: block;
+    position: relative;
+    height: 100px;
+    width: 100px;
+}
+
+.badge_dark_box,
+.badge_light_box {
+    background: transparent url(/static/ft/img/badge/box_dark.png) no-repeat 0 0;
+    padding: 25px;
+    height: 100px;
+    width: 100px;
+}
+
+.badge_dark_box {
+    margin: 10px auto;
+}
+
+.badge_light_box {
+    background-image: url(/static/ft/img/badge/box_light.png);
+    float: left;
+    margin: 0 30px 0 0;
+}
+
+#recaptcha {
+    margin: 10px auto;
+}
+
+#recaptcha_area {
+    margin: 0 auto;
+}
+
+.money {
+    cursor: pointer;
+}
+
+.points_submenu {
+    display: none;
+    background-color: #222;
+    margin: 0;
+    padding: 5px 0 10px;
+    float: left;
+    list-style: none;
+    position: absolute;
+    top: 30px;
+    left: 0;
+    text-align: center;
+    width: 133px;
+    -webkit-border-bottom-left-radius: 5px;
+    -webkit-border-bottom-right-radius: 5px;
+    -moz-border-radius-bottomleft: 5px;
+    -moz-border-radius-bottomright: 5px;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+    z-index: 10;
+}
+
+.money:hover ul,
+.money.hover ul {
+    display: block;
+}
+
+.money .points_submenu li {
+    background-color: #222;
+    padding: 0 10px;
+    display: block;
+    float: none;
+    text-align: right;
+}
+
+.points_submenu a:link,
+.points_submenu a:visited {
+    color: #fff;
+    font-size: 12px;
+    line-height: 15px;
+}
+
+.points_submenu a:hover,
+.points_submenu a:active {
+    text-decoration: underline;
+}
+
+.footerad_cast1 {
+    background: url(/static/ft/img/ad/banner_bg001.jpg) no-repeat 0 0;
+    background-size: 1016px 284px;
+}
+
+.footerad_cast2 {
+    background: url(/static/ft/img/ad/banner_bg002.jpg) no-repeat 0 0;
+    background-size: 1016px 284px;
+}
+
+.footerad_cast3 {
+    background: url(/static/ft/img/ad/banner_bg003.jpg) no-repeat 0 0;
+    background-size: 1016px 284px;
+}
+
+.footerad_cast4 {
+    background: url(/static/ft/img/ad/banner_bg004.jpg) no-repeat 0 0;
+    background-size: 1016px 284px;
+}
+
+.footerad_cast5 {
+    background: url(/static/ft/img/ad/banner_bg005.jpg) no-repeat 0 0;
+    background-size: 1016px 284px;
+}
+
+.fb_request_overlay {
+    background: transparent url(/static/ft/img/overlay/overlay_normal.png) no-repeat 0 0;
+    position: relative;
+    width: 705px;
+    height: 495px;
+}
+
+.fb_request_overlay .offer_content {
+    position: absolute;
+    left: 20px;
+    top: 40px;
+    width: 660px;
+}
+
+.fb_request_overlay .close_button {
+    background: transparent url(/static/ft/img/overlay/btn_close.gif) no-repeat 0 0;
+    display: block;
+    height: 14px;
+    width: 15px;
+    position: absolute;
+    top: 20px;
+    right: 25px;
+}
+
+.fb_request_overlay .close_button:hover {
+    background-position: 0 -14px;
+}
+
+.fb_request_overlay .close_button span {
+    display: none;
+}
+
+.fb_request_overlay .post_to_profile {
+    color: #3b5998;
+    position: absolute;
+    top: 15px;
+    left: 25px;
+}
+
+.fb_request_overlay .post_to_profile:hover {
+    text-decoration: underline;
+}
+
+#daily_game_overlay {
+    background: transparent url(/static/ft/img/lucky_draw/bg.png) no-repeat 0 0;
+    position: relative;
+    height: 533px;
+    width: 867px;
+}
+
+#daily_game_overlay .close_button {
+    background: transparent url(/static/ft/img/overlay/btn_close.gif) no-repeat 0 0;
+    display: block;
+    height: 14px;
+    width: 15px;
+    position: absolute;
+    top: 150px;
+    right: 65px;
+}
+
+#daily_game_overlay .close_button:hover {
+    background-position: 0 -14px;
+}
+
+#daily_game_overlay .close_button span {
+    display: none;
+}
+
+#daily_game_content {
+    color: #0cf;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0 auto;
+    width: 480px;
+    position: absolute;
+    top: 270px;
+    left: 165px;
+}
+
+#daily_game_swf_container {
+    margin-top: -40px;
+}
+
+.overlaybox {
+    background: transparent url(/static/ft/img/overlay/overlay_normal.png) no-repeat 0 0;
+    position: relative;
+    width: 705px;
+    height: 495px;
+}
+
+.overlaybox.large {
+    background: transparent url(/static/ft/img/overlay/overlay_large.png) no-repeat 0 0;
+    position: relative;
+    width: 805px;
+    height: 565px;
+}
+
+.overlaybox.small {
+    background: transparent url(/static/ft/img/overlay/overlay_small.png) no-repeat 0 0;
+    position: relative;
+    width: 498px;
+    height: 350px;
+}
+
+.overlaybox h1,
+.overlaybox.large h1 {
+    color: #333;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 0 25px 20px 25px;
+    padding: 20px 0 0;
+    text-align: left;
+}
+
+.overlaybox .close_button,
+.overlaybox.large .close_button,
+.overlaybox.small .close_button {
+    background: transparent url(/static/ft/img/overlay/btn_close.gif) no-repeat 0 0;
+    display: block;
+    height: 14px;
+    width: 15px;
+    position: absolute;
+    top: 20px;
+    right: 25px;
+}
+
+.overlaybox .close_button:hover,
+.overlaybox.large .close_button:hover,
+.overlaybox.small .close_button:hover {
+    background-position: 0 -14px;
+}
+
+.overlaybox .close_button span,
+.overlaybox.large .close_button span,
+.overlaybox.small .close_button span {
+    display: none;
+}
+
+.overlaybox .box {
+    position: relative;
+    margin: 20px auto 0;
+    width: 600px;
+}
+
+.overlaybox .box_footer {
+    background: transparent url(/static/ft/img/overlay/long_bar.png) no-repeat center 0;
+    color: #fff;
+    font-size: 18px;
+    padding-top: 10px;
+    position: absolute;
+    height: 49px;
+    width: 705px;
+    bottom: 0;
+    left: 0;
+}
+
+.overlaybox .box_footer a {
+    color: #ff7200;
+}
+
+.overlaybox .box_footer a:hover {
+    text-decoration: underline;
+}
+
+#claim_badge_overlay {
+    color: #333;
+    width: 690px;
+    font-size: 14px;
+    text-align: center;
+}
+
+#claim_badge_overlay h1 {
+    color: #09f;
+    font-size: 28px;
+    padding: 30px 0 0;
+    text-align: center;
+}
+
+#claim_badge_overlay h2 {
+    color: #333;
+    font-size: 28px;
+    margin: 20px auto;
+}
+
+.big_badge_claim_overlay .ftbig,
+.big_badge_claim_overlay .xpbig{
+	float: left;
+	position: relative;
+	background: transparent url(/static/ft/img/icons/icon_xp.png) no-repeat 0 center;
+	height: 60px;
+    padding: 45px 0 45px 70px;
+    margin-left: 0px;
+}
+
+.big_badge_claim_overlay .ftbig {
+    background-image: url(/static/ft/img/icons/icon_ft.png);
+    float: right;
+}
+
+#claim_badge_overlay .ft,
+#claim_badge_overlay .xp {
+    background: transparent url(/static/ft/img/icons/icon_xp.png) no-repeat 0 center;
+    float: left;
+    position: relative;
+    height: 60px;
+    padding: 45px 0 45px 40px;
+    margin-top: -60px;
+    background-size: 50%;
+    margin-left: 20px;
+    padding-left: 35px;
+    left: -12px;
+}
+
+#claim_badge_overlay .ft {
+    background-image: url(/static/ft/img/icons/icon_ft.png);
+    margin-top: -60px;
+    background-size: 50%;
+    float: right;
+}
+
+#claim_badge_overlay .points {
+    color: #ff4800;
+    font-size: 16px;
+    font-weight: bold;
+    line-height: 60px;
+}
+
+#claim_badge_overlay .ftbig .points {
+    color: #dd78f9;
+}
+
+#claim_badge_overlay .ft .points {
+    color: #dd78f9;
+}
+
+#claim_badge_overlay .desc {
+    display: none;
+    background-color: #09f;
+    color: #fefefe;
+    font-size: 11px;
+    padding: 10px 15px;
+    position: absolute;
+    bottom: 105px;
+    /* left: -110px; */
+    left: -60px;
+    text-align: left;
+    width: 250px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    border-radius: 10px;
+    z-index: 10;
+}
+
+#claim_badge_overlay .desc .arrow {
+    background: transparent url(/static/ft/img/dashboard/ico_arrow_02.gif) no-repeat 0 0;
+    position: absolute;
+    height: 8px;
+    width: 15px;
+    bottom: -8px;
+    left: 50%;
+    margin-left: -8px;
+}
+
+#claim_badge_overlay .gp:hover .desc,
+#claim_badge_overlay .xp:hover .desc {
+    display: block;
+}
+
+#claim_badge_overlay .badge_light_box:hover .desc {
+    display: block;
+}
+
+.big_badge_claim_overlay {
+    padding-top: 50px;
+    width: 235px;
+    margin: auto;
+}
+
+#claim_badge_overlay .buttonfacebook,
+#fb_connect_overlay .buttonfacebook,
+#tts_landing_overlay .buttonfacebook {
+    background-image: url(/static/ft/img/icons/icon_fb.png);
+    background-position: 20px center;
+    background-repeat: no-repeat;
+}
+
+#claim_badge_overlay .buttontwitter {
+    background-image: url(/static/ft/img/icons/icon_twitter.png);
+    background-position: 20px center;
+    background-repeat: no-repeat;
+}
+
+#fb_connect_overlay h1 {
+    color: #0f5ab8;
+    text-align: center;
+    margin-bottom: 0;
+}
+
+#fb_connect_overlay .box {
+    margin-top: 10px;
+}
+
+#tts_landing_overlay {
+    font-size: 14px;
+}
+
+#tts_landing_overlay h1 {
+    color: #165b8a;
+    padding-top: 40px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.tts_image_block {
+    background-color: #bdd066;
+    padding: 10px;
+    margin: 30px auto;
+    width: 140px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    border-radius: 10px;
+}
+
+.tts_image_block img {
+    display: block;
+    margin: 10px auto;
+}
+
+#comments_page_number,
+#latestanim_page_number,
+#userrecentmovies_page_number,
+#userrecommend_page_number,
+#movies_page_number,
+#users_page_number,
+#shop_page_number {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+body.timeset1,
+html.timeset1 {
+    background-image: url(/static/ft/img/index/fade.png), linear-gradient(#029df7, #01ffe7);
+    background-color: #01ffe7;
+    background-repeat: repeat-x;
+}
+
+body.timeset2,
+html.timeset2 {
+    background-image: url(/static/ft/img/index/fade.png), linear-gradient(#64aff2, #8f41bb);
+    background-color: #8f41bb;
+    background-repeat: repeat-x;
+}
+
+body.timeset3,
+html.timeset3 {
+    background-image: url(/static/ft/img/index/fade.png), linear-gradient(#016074, #00015e);
+    background-color: #00015e;
+    background-repeat: repeat-x;
+}
+
+body.timeset4,
+html.timeset4 {
+    background-image: url(/static/ft/img/index/fade.png), linear-gradient(#000c52, #0026ff);
+    background-color: #0026ff;
+    background-repeat: repeat-x;
+}
+
+#loading.loading-active {
+    background: transparent url(/static/ft/img/dashboard/loading.gif) no-repeat 0 center;
+    margin: 0 auto;
+    width: 55px;
+    height: 70px;
+}
+
+.bdg_spacer {
+    height: 3px;
+}
