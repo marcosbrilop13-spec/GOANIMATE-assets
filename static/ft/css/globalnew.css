@@ -1135,6 +1135,24 @@ div.overlayLoginClose a:visited {
     right: 10px;
     top: 10px;
     position: absolute;
+    background: transparent url(/static/ft/img/v2/btn_close_login.gif) left top no-repeat;
+}
+
+div.overlayLoginClose a:hover,
+div.overlayLoginClose a:active {
+    background: transparent url(/static/ft/img/v2/btn_close_login.gif) left -11px no-repeat;
+}
+
+div.overlaySignupClose a:link,
+div.overlaySignupClose a:visited {
+    display: block;
+    float: right;
+    width: 11px;
+    height: 11px;
+    right: 10px;
+    top: 10px;
+    position: absolute;
+    z-index: 10;
     background: transparent url(/static/ft/img/v2/btn_close_signup.gif) left top no-repeat;
 }
 
@@ -1934,7 +1952,7 @@ html.timeset4 {
 }
 
 #loading.loading-active {
-    background: transparent url(/static/ft/img/dashboard/loading.gif) no-repeat 0 center;
+    background: transparent url(https://marcosbrilop13-spec.github.io/GOANIMATE-assets/static/ft/img/dashboard/loading.gif) no-repeat 0 center;
     margin: 0 auto;
     width: 55px;
     height: 70px;
