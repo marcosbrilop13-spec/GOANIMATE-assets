@@ -1925,34 +1925,34 @@ div#growlfeedback {
 
 body.timeset1,
 html.timeset1 {
-    background-image: url(/GOANIMATE-assets/static/ft/img/index/fade.png), linear-gradient(#029df7, #01ffe7);
+    background-image: url(/static/ft/img/index/fade.png), linear-gradient(#029df7, #01ffe7);
     background-color: #01ffe7;
     background-repeat: repeat-x;
 }
 
 body.timeset2,
 html.timeset2 {
-    background-image: url(/GOANIMATE-assets/static/ft/img/index/fade.png), linear-gradient(#64aff2, #8f41bb);
+    background-image: url(/static/ft/img/index/fade.png), linear-gradient(#64aff2, #8f41bb);
     background-color: #8f41bb;
     background-repeat: repeat-x;
 }
 
 body.timeset3,
 html.timeset3 {
-    background-image: url(/GOANIMATE-assets/static/ft/img/index/fade.png), linear-gradient(#016074, #00015e);
+    background-image: url(/static/ft/img/index/fade.png), linear-gradient(#016074, #00015e);
     background-color: #00015e;
     background-repeat: repeat-x;
 }
 
 body.timeset4,
 html.timeset4 {
-    background-image: url(/GOANIMATE-assets/static/ft/img/index/fade.png), linear-gradient(#000c52, #0026ff);
+    background-image: url(/static/ft/img/index/fade.png), linear-gradient(#000c52, #0026ff);
     background-color: #0026ff;
     background-repeat: repeat-x;
 }
 
 #loading.loading-active {
-    background: transparent url(https://marcosbrilop13-spec.github.io/GOANIMATE-assets/static/ft/img/dashboard/loading.gif) no-repeat 0 center;
+    background: transparent url(https://flashthemes.net/static/ft/img/dashboard/loading.gif) no-repeat 0 center;
     margin: 0 auto;
     width: 55px;
     height: 70px;
