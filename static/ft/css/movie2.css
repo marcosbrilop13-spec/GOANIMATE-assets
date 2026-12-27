@@ -22,7 +22,7 @@ div.brief_duration {
 }
 
 #movie_wrapper {
-    background: #333 url(https://flashthemes.net/static/ft/img/common/bg02.png) no-repeat 0 0;
+    background: #333 url(https://marcosbrilop13-spec.github.io/GOANIMATE-assets/static/ft/img/common/bg02.png) no-repeat 0 0;
     color: #fff;
     padding: 20px 0 10px 0;
     width: 1016px;
@@ -59,7 +59,7 @@ div.brief_duration {
 }
 
 #movie_header .views {
-    background: #3e3e3e url(https://flashthemes.net/static/ft/img/movie/ico_view.gif) no-repeat 4px 50%;
+    background: #3e3e3e url(https://marcosbrilop13-spec.github.io/GOANIMATE-assets/static/ft/img/movie/ico_view.gif) no-repeat 4px 50%;
     border: 1px solid #666;
     float: right;
     padding: 3px 6px 3px 26px;
@@ -104,7 +104,7 @@ div.brief_duration {
 }
 
 .recommend_button {
-    background: #3f3f3f url(https://flashthemes.net/static/ft/img/movie/ico_recommend.gif) no-repeat 2px 0;
+    background: #3f3f3f url(https://marcosbrilop13-spec.github.io/GOANIMATE-assets/static/ft/img/movie/ico_recommend.gif) no-repeat 2px 0;
     border: 1px solid #999;
     color: #fff;
     display: block;
@@ -154,7 +154,7 @@ div.brief_duration {
     transition: all .3s ease-out;
     -webkit-transition: all .3s ease-out;
     -moz-transition: all .3s ease-out;
-    background-image: url(https://flashthemes.net/static/ft/img/movie/icon_flag.png);
+    background-image: url(https://marcosbrilop13-spec.github.io/GOANIMATE-assets/static/ft/img/movie/ico_flag.png);
     border: 1px solid #444;
     background-color: #333;
     color: #fff;
@@ -180,7 +180,7 @@ div.brief_duration {
 }
 
 #download_button {
-    background: #aaa url(https://flashthemes.net/static/ft/img/movie/ico_download.gif) no-repeat -60px 50%;
+    background: #aaa url(https://web.archive.org/web/20260111204501/https://flashthemes.net/static/ft/img/movie/ico_download.gif) no-repeat -60px 50%;
     border: 1px solid #ddd;
     color: #333;
     display: block;
@@ -196,11 +196,11 @@ div.brief_duration {
 }
 
 #download_button.active {
-    background: #f62 url(https://flashthemes.net/static/ft/img/movie/ico_download.gif) no-repeat 0 50%;
+    background: #f62 url(https://web.archive.org/web/20260111204501/https://flashthemes.net/static/ft/img/movie/ico_download.gif) no-repeat 0 50%;
 }
 
 #download_button.ready {
-    background: #6cb73a url(https://flashthemes.net/static/ft/img/movie/ico_download.gif) no-repeat -30px 50%;
+    background: #6cb73a url(https://web.archive.org/web/20260111204501/https://flashthemes.net/static/ft/img/movie/ico_download.gif) no-repeat -30px 50%;
 }
 
 #download_button span {
