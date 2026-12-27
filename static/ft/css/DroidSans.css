@@ -2,7 +2,7 @@
   font-family: 'Droid Sans';
   font-style: normal;
   font-weight: bold;
-  src: local('Droid Sans Bold'), local('DroidSans-Bold'), url('GOANIMATE-assets/static/ft/ttf/DroidSans-Bold.ttf') format('truetype');
+  src: local('Droid Sans Bold'), local('DroidSans-Bold'), url('/GOANIMATE-assets/static/ft/ttf/DroidSans-Bold.ttf') format('truetype');
 }
 
 @font-face {
