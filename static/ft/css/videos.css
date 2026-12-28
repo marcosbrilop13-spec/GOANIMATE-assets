@@ -161,7 +161,7 @@
   }
 }
 .video-main {
-  background: #ddd url(/web/20160206143513im_/http://lightspeed.goanimate.com/static/1891aa8b1d18feb6/go/img/videos/img_shadow.png) repeat-x 0 0;
+  background: #ddd url(/GOANIMATE-assets/static/ft/img/dashboard/img_shadow.png) repeat-x 0 0;
   border-bottom: 1px solid #b6b6b6;}
 .video-main .container {
   position: relative;
@@ -434,7 +434,7 @@
   line-height: 20px;
 }
 .aside-block .content {
-  background: #ccc url(/web/20160206143513im_/http://lightspeed.goanimate.com/static/1891aa8b1d18feb6/go/img/videos/img_shadow.png) repeat-x 0 0;
+  background: #ccc url(/GOANIMATE-assets/static/ft/img/dashboard/img_shadow.png) repeat-x 0 0;
   height: 100%;
   overflow: hidden;
 }
