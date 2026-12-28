@@ -26,7 +26,7 @@ div.content {
 }
 
 #vm-title {
-	background: url(/web/20261111204528im_/https://flashthemes.net/static/ft/img/videomaker/home/top_thumbnails_bg.jpg) repeat 0 0;
+	background: url(/GOANIMATE-assets/static/ft/img/videomaker/home/top_thumbnails_bg.jpg) repeat 0 0;
 	-webkit-animation: bg-scrolling 40s infinite;
 	-webkit-animation-timing-function: linear;
 	-moz-animation-timing-function: linear;
@@ -38,7 +38,7 @@ div.content {
 }
 
 .vm-title-inside {
-	background: transparent url(/web/20261111204528im_/https://flashthemes.net/static/ft/img/videomaker/home/img_tagline_bg.png) no-repeat 0 0;
+	background: transparent url(/GOANIMATE-assets/static/ft/img/videomaker/home/img_tagline_bg.png) no-repeat 0 0;
 	height: 171px;
 	width: 917px;
 	margin: 55px auto 0;
